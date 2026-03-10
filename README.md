@@ -14,7 +14,7 @@ targets: [
     .target(
         name: "App",
         dependencies: [
-            .product(name: "MailgunKit", package: "MailgunKit"),
+            .product(name: "MailgunKit", package: "mailgun-kit"),
         ]
     ),
 ]
