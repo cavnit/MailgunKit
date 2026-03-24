@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "MailgunKit",
+    name: "mailgun-kit",
     platforms: [
         .macOS(.v15),
     ],
